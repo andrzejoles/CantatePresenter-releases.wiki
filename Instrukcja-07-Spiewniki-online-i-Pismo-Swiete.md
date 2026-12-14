@@ -6,7 +6,7 @@ Przycisk **Śpiewniki** na górnym pasku otwiera okno śpiewników, a wstawiona 
 2. Na stronie pieśni kliknij **Wstaw tekst**, **Wstaw chwyty** albo **Wstaw tekst i chwyty**. Tekst trafia do pola tekstu (zwrotki numerowane w serwisie dostają nagłówek „[Zwrotka N]”, refren „[Refren]”), chwyty do widoku **Chwyty gitarowe / Taby**. Gdy pole tytułu albo autora jest puste, program wpisuje tytuł i autorów ze strony. Przejrzyj podział na slajdy i kliknij **Zapisz**; adres strony zapisze się jako źródło pieśni.
 3. Okno pokazuje strony bez reklam i okien zgody. Sklep, filmy i strony spoza serwisów otwierają się w zwykłej przeglądarce.
 4. Śpiewnik Wywroty bez logowania pokazuje tylko początek opracowania, a przyciski są wtedy nieaktywne. Zaloguj się na stronie (logowanie zostaje zapamiętane).
-5. Strony Śpiewnika Giszowiec są pisane ręcznie, więc po wstawieniu sprawdź podział na zwrotki; program rozpoznaje numery zwrotek, „Ref.”, „Coda:” i pogrubione wiersze chwytów (chwyt staje nad tą literą, nad którą widać go na stronie).
+5. W Śpiewniku Giszowiec program bierze zwrotki i refreny tak, jak oznacza je strona (numery zwrotek, „Ref.”, refren na tle), chwyt stawia nad tą sylabą, nad którą stoi na stronie, a autorów wpisuje z nagłówka pieśni. Chwyty są wstawiane w tonacji widocznej na stronie: jeśli zmienisz ją przyciskami **−½ / +½** serwisu, program wstawi chwyty po zmianie.
 
 Program nie pobiera niczego z serwisów sam: wstawia tylko pieśń otwartą na ekranie, po kliknięciu (regulamin Śpiewnika Wywroty zabrania pobierania automatycznego i masowego; tak samo program traktuje Śpiewnik Giszowiec). Teksty i opracowania należą do ich autorów; za ich wyświetlanie w kościele odpowiada parafia.
 
